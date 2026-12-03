@@ -56,3 +56,7 @@ dkms.conf
 
 # Tools folder
 dtekv-tools/
+
+*.bin
+*.elf.txt
+desktop.ini
